@@ -207,7 +207,7 @@ Then open `http://localhost:5173`.
 Other scripts:
 
 ```bash
-bun run build    # type-check with tsc, then build to dist/
+bun run build    # type-check, then build to dist/
 bun run preview  # serve the production build
 ```
 

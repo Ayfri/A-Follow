@@ -21,14 +21,13 @@
   "homepage": "https://afollow.ayfri.com/",
   "license": "MIT",
   "type": "module",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "dev": "bun --bun vite",
-    "build": "tsc && bun --bun vite build",
+    "build": "bun check && bun --bun vite build",
     "preview": "bun --bun vite preview"
   },
   "devDependencies": {
-    "typescript": "~7.0.2",
     "vite": "~8.3.5"
   },
   "dependencies": {
